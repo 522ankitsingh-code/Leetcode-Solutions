@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/0065-valid-number) |
 | [0115-distinct-subsequences](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/0940-distinct-subsequences-ii) |
 | [1096-brace-expansion-ii](https://github.com/522ankitsingh-code/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
